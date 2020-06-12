@@ -1,4 +1,4 @@
-Welcome to the TyperHelperOS, here we can get image of panels from App.
+Welcome to the TyperHelperOS, here you can get image of panels from App.
 
 
 
